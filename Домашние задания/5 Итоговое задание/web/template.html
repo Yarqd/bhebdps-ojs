@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141222">
+  <title>Рубеж · Закатный мост</title>
+  <style>/*STYLE*/</style>
+</head>
+<body>
+  <header>
+    <div class="brand"><i data-icon="crest"></i>РУБЕЖ</div>
+    <nav>
+      <button id="arena" class="active"><i data-icon="swords"></i>Арена</button>
+      <button id="heroes"><i data-icon="helmet"></i>Герои</button>
+      <button id="journal"><i data-icon="book"></i>Журнал</button>
+    </nav>
+    <div class="tools">
+      <button id="help" title="Правила игры" aria-label="Правила игры"><i data-icon="help"></i></button>
+      <button id="sound" title="Включить звук" aria-label="Включить звук"><i data-icon="mute"></i></button>
+      <button id="full" title="На весь экран" aria-label="На весь экран"><i data-icon="full"></i></button>
+    </div>
+  </header>
+  <main>
+    <section class="scene" aria-label="Поле боя">
+      <canvas id="field"></canvas>
+      <div class="location"><i data-icon="pin"></i>Закатный мост</div>
+      <div id="round" hidden></div>
+      <button id="seed" title="Изменить номер боя"><i data-icon="dice"></i><span>Бой №42</span></button>
+      <div id="event" aria-live="polite"></div>
+    </section>
+    <div class="panel">
+      <section id="controls">
+        <div class="mode">
+          <button id="mode" class="metal"><i data-icon="bot"></i><span>Автобой</span><i data-icon="down"></i></button>
+          <button id="reset" class="metal" title="Вернуться к подготовке" aria-label="Вернуться к подготовке" hidden><i data-icon="reset"></i></button>
+        </div>
+        <button id="start" class="primary"><i data-icon="swords"></i>Начать бой</button>
+        <div class="tempo"><i data-icon="fast"></i><div id="speeds">
+          <button class="chosen">1×</button><button>2×</button><button>4×</button>
+        </div></div>
+      </section>
+      <section id="manual" hidden>
+        <strong id="actor"></strong><select id="target" aria-label="Цель"></select>
+        <select id="tactic" aria-label="Движение"><option value="approach">К цели</option><option value="hold">С места</option><option value="retreat">Отступить</option></select>
+        <button id="hit"  class="primary"></button>
+        <button id="spell" class="metal">Заклинание · 12</button>
+        <button id="leave" class="metal" title="Вернуться к подготовке" aria-label="Вернуться к подготовке"><i data-icon="reset"></i></button>
+      </section>
+      <div class="roster-head"><h2><i data-icon="helmet"></i>Участники <span id="amount"></span></h2>
+      <div class="rule"></div><button id="setup"><i data-icon="edit"></i>Изменить состав</button></div>
+      <section id="cards"></section>
+    </div>
+  </main>
+  <dialog id="dialog">
+    <div class="dialog-head"><h2 id="title"></h2><button id="close" aria-label="Закрыть"><i data-icon="close"></i></button></div>
+    <div id="content"></div>
+  </dialog>
+  <script>/*CODE*/</script>
+</body>
+</html>

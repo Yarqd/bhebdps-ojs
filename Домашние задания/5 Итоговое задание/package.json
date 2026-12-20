@@ -1,0 +1,33 @@
+{
+  "name": "rpg-duels",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RPG-персонажи и королевская битва",
+  "main": "index.js",
+  "scripts": {
+    "start": "node demo.js",
+    "tournament": "node tournament.js",
+    "test": "jest --runInBand --coverage",
+    "build": "node build.js"
+  },
+  "jest": {
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "index.js",
+      "demo.js",
+      "tournament.js"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "branches": 90,
+        "functions": 90,
+        "lines": 90,
+        "statements": 90
+      }
+    },
+    "restoreMocks": true
+  },
+  "devDependencies": {
+    "jest": "30.5.2"
+  }
+}
